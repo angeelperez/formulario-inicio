@@ -1,0 +1,101 @@
+:root{
+    --bg-1:#eef2ff;
+    --bg-2:#ffffff;
+    --accent:#1e3a8a;
+    --accent-2:#2563eb;
+    --muted:#6b7280;
+  }
+  
+  *{box-sizing:border-box}
+  
+  html,body{
+    height:100%;
+    margin:0;
+    font-family: Roboto, "Helvetica Neue", Arial;
+    background: linear-gradient(180deg,var(--bg-1) 0%, #f8fafc 100%);
+    color:#0f172a;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+  
+  .container{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:24px;
+  }
+  
+  .card{
+    width:100%;
+    max-width:420px;
+    background:var(--bg-2);
+    border-radius:12px;
+    padding:28px;
+    box-shadow:0 8px 30px rgba(15,23,42,0.08);
+    border:1px solid rgba(15,23,42,0.04);
+  }
+  
+  h1{
+    margin:0 0 6px 0;
+    font-size:1.25rem;
+    color:var(--accent);
+    letter-spacing:0.2px;
+  }
+  
+  .subtitle{
+    margin:0 0 18px 0;
+    font-size:0.9rem;
+  }
+  
+  label{
+    display:block;
+    margin:12px 0 6px 0;
+    font-size:0.88rem;
+    color:#111827;
+  }
+  
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  textarea{
+    width:100%;
+    padding:10px 12px;
+    border-radius:8px;
+    border:1px solid #e6e9ef;
+    background:#fff;
+    font-size:0.95rem;
+    outline: none;
+    transition:box-shadow .12s ease, border-color .12s ease;
+  }
+  
+ 
+  
+  textarea{
+    resize:vertical;
+    min-height:100px;
+  }
+  
+  textarea:focus{
+    border-color:var(--accent-2);
+    box-shadow:0 4px 14px rgba(37,99,235,0.12);
+  }
+  
+  .actions{
+    display:flex;
+    gap:10px;
+    margin-top:18px;
+  }
+  
+  button{
+    flex:1;
+    padding:10px 12px;
+    border-radius:10px;
+    font-size:0.95rem;
+    cursor:pointer;
+    border:1px solid transparent;
+    min-height:44px;
+  }
+
+  
+  
